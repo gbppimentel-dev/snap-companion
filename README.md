@@ -113,3 +113,7 @@ Unofficial fan companion, independent of Nintendo, The Pokémon Company, Creatur
 | [docs/ROUTE_MAP.md](docs/ROUTE_MAP.md) | Map model and alignment limits |
 | [docs/PRIVACY.md](docs/PRIVACY.md) | Local data and permissions |
 | [docs/BUILDING.md](docs/BUILDING.md) | Build and signing workflow |
+
+## AI-Assisted Development
+
+I use AI agents and coding assistants to help build, debug, and document parts of this project. My workflow includes setting requirements, providing context and prompts, reviewing changes, and iterating on the results. Existing upstream and third-party credits still apply.
